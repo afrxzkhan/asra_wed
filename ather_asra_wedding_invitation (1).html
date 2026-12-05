@@ -1,0 +1,1964 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Ather &amp; Asra — Wedding Invitation | اطہر اور اسراء</title>
+
+  <!-- Google Fonts: Playfair Display, Montserrat, Amiri (Arabic), Noto Nastaliq Urdu -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            wine: '#6E1F2F',
+            wineDark: '#4D1320',
+            wineDeep: '#380C16',
+            gold: '#C9A25B',
+            goldLight: '#E5C98B',
+            goldDark: '#9E7835',
+            ivory: '#FAF4EF',
+            blush: '#F4E8E3',
+            blushDeep: '#E8D5CD',
+            ink: '#3A1F24',
+            muted: '#7A5C61'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Montserrat"', 'system-ui', 'sans-serif'],
+            arabic: ['"Amiri"', 'serif'],
+            urdu: ['"Noto Nastaliq Urdu"', '"Amiri"', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --wine: #6E1F2F;
+      --wine-dark: #4D1320;
+      --gold: #C9A25B;
+      --gold-light: #E5C98B;
+      --ivory: #FAF4EF;
+      --blush: #F4E8E3;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: #ECE0D9;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', sans-serif;
+      color: #3A1F24;
+      background: radial-gradient(circle at top, #F6EBE6 0%, #E7D6CE 100%);
+      overflow-x: hidden;
+      min-height: 100svh;
+    }
+
+    /* Urdu RTL Typography Overrides */
+    body.lang-ur {
+      font-family: 'Noto Nastaliq Urdu', 'Amiri', serif;
+    }
+    body.lang-ur .font-serif,
+    body.lang-ur .font-sans {
+      font-family: 'Noto Nastaliq Urdu', 'Amiri', serif !important;
+      letter-spacing: 0 !important;
+      line-height: 2.05;
+    }
+    body.lang-ur .uppercase {
+      text-transform: none !important;
+    }
+    body.lang-ur .tracking-widest,
+    body.lang-ur .tracking-wider {
+      letter-spacing: 0 !important;
+    }
+
+    /* Mobile-first Luxury Shell */
+    .invite-shell {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      margin: 0 auto;
+      background: linear-gradient(180deg, #FAF4EF 0%, #F4E8E3 36%, #FAF4EF 70%, #F4E8E3 100%);
+      min-height: 100svh;
+      box-shadow: 0 24px 80px rgba(77, 19, 32, 0.16);
+      overflow-x: hidden;
+    }
+
+    /* Subtle paper dot grain */
+    .invite-shell::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 440px;
+      height: 100%;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(110, 31, 47, 0.028) 1px, transparent 0);
+      background-size: 22px 22px;
+      z-index: 1;
+    }
+
+    /* =========================================================
+       ALWAYS-VISIBLE PINNED TOP BAR (LANGUAGE + MUSIC)
+    ========================================================== */
+    #top-pill-bar {
+      position: fixed;
+      top: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 6px 5px 10px;
+      border-radius: 9999px;
+      background: rgba(250, 244, 239, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1.25px solid rgba(201, 162, 91, 0.72);
+      box-shadow: 0 10px 28px rgba(77, 19, 32, 0.18);
+      direction: ltr; /* Keep bar layout consistent in both EN & UR */
+      white-space: nowrap;
+    }
+
+    .lang-seg-btn {
+      padding: 5px 12px;
+      border-radius: 9999px;
+      font-size: 12px;
+      font-weight: 600;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      color: #6E1F2F;
+      line-height: 1.2;
+    }
+    .lang-seg-btn.active {
+      background: linear-gradient(135deg, #6E1F2F 0%, #4D1320 100%);
+      color: #FAF4EF;
+      box-shadow: 0 2px 8px rgba(110, 31, 47, 0.28), inset 0 0 0 1px rgba(229, 201, 139, 0.55);
+    }
+
+    /* Preloader */
+    #preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      background: radial-gradient(circle at center, #FAF4EF 0%, #F1E3DC 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.6s ease, visibility 0.6s ease;
+    }
+    #preloader.hidden-loader {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    /* 3D Book Opening Overlay */
+    #book-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 8000;
+      background: radial-gradient(circle at 50% 42%, #F8ECE6 0%, #EAD6CC 58%, #DFC1B5 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding-top: 44px;
+      transition: opacity 0.85s ease, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.85s ease;
+    }
+    #book-overlay.opened {
+      opacity: 0;
+      transform: scale(1.14);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .book-scene {
+      perspective: 1400px;
+      width: 248px;
+      height: 344px;
+      position: relative;
+      z-index: 10;
+      cursor: pointer;
+    }
+
+    .book-3d {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+      filter: drop-shadow(0 28px 34px rgba(56, 12, 22, 0.38));
+    }
+
+    .book-pages {
+      position: absolute;
+      inset: 4px 4px 4px 10px;
+      background: linear-gradient(90deg, #E7DACB 0%, #FAF4EF 12%, #FAF4EF 100%);
+      border-radius: 4px 12px 12px 4px;
+      box-shadow: inset 6px 0 14px rgba(110, 31, 47, 0.14);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .book-cover {
+      position: absolute;
+      inset: 0;
+      transform-origin: left center;
+      transform-style: preserve-3d;
+      transition: transform 1.15s cubic-bezier(0.32, 0.08, 0.24, 1);
+      border-radius: 5px 14px 14px 5px;
+      background:
+        radial-gradient(circle at 30% 20%, rgba(229, 201, 139, 0.16) 0%, transparent 55%),
+        linear-gradient(135deg, #7E2437 0%, #6E1F2F 48%, #4D1320 100%);
+      box-shadow:
+        inset 12px 0 18px rgba(25, 4, 9, 0.42),
+        inset -2px 0 4px rgba(229, 201, 139, 0.25);
+      backface-visibility: hidden;
+    }
+
+    .book-scene.opening .book-cover {
+      transform: rotateY(-138deg);
+    }
+    .book-scene.opening .book-3d {
+      transform: translateX(18px) scale(1.06);
+    }
+
+    .book-spine-crease {
+      position: absolute;
+      left: 14px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(180deg, rgba(229,201,139,0.15), rgba(229,201,139,0.55), rgba(229,201,139,0.15));
+    }
+
+    /* Hanging Mughal Lanterns */
+    .fanoos-bar {
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 440px;
+      pointer-events: none;
+      z-index: 25;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 10px;
+    }
+    .fanoos-swing {
+      transform-origin: top center;
+      transition: transform 0.35s ease-out;
+      will-change: transform;
+    }
+
+    /* Fixed Corner Roses with Scroll Parallax */
+    .corner-rose {
+      position: fixed;
+      pointer-events: none;
+      z-index: 22;
+      will-change: transform;
+      transition: transform 0.25s ease-out;
+    }
+
+    /* Mughal Pointed Arch Frame */
+    .mughal-arch {
+      position: relative;
+      border-radius: 190px 190px 18px 18px;
+      border: 1.5px solid rgba(201, 162, 91, 0.78);
+      box-shadow:
+        0 0 0 5px rgba(250, 244, 239, 0.76),
+        0 0 0 6px rgba(201, 162, 91, 0.36),
+        0 18px 42px rgba(110, 31, 47, 0.08);
+      overflow: hidden;
+    }
+
+    /* Word-safe Hero Name Typography */
+    .hero-name-title {
+      font-size: clamp(1.55rem, 6vw, 2.3rem);
+      line-height: 1.24;
+      color: #6E1F2F;
+      font-weight: 600;
+      word-break: keep-all;
+      overflow-wrap: normal;
+    }
+    body.lang-ur .hero-name-title {
+      font-size: clamp(1.75rem, 6.5vw, 2.35rem);
+      line-height: 1.95 !important;
+    }
+
+    .word-nowrap {
+      display: inline-block;
+      white-space: nowrap;
+    }
+
+    .letter-char {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(7px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .letter-char.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .urdu-fade-name {
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .urdu-fade-name.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Scroll-in Soft Reveal */
+    .reveal-up {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-up.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Pull-to-Reveal Scroll */
+    .gold-rod {
+      height: 16px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #F5E1B2 0%, #C9A25B 48%, #98712F 100%);
+      box-shadow: 0 6px 14px rgba(110, 31, 47, 0.22);
+      position: relative;
+    }
+    .gold-rod::before,
+    .gold-rod::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #FFF0C7 0%, #C9A25B 55%, #8D6627 100%);
+      box-shadow: 0 3px 8px rgba(77, 19, 32, 0.28);
+    }
+    .gold-rod::before { left: -8px; }
+    .gold-rod::after { right: -8px; }
+
+    .scroll-paper {
+      overflow: hidden;
+      height: 0px;
+      transition: height 0.2s ease-out;
+      background: linear-gradient(180deg, #F3E8DD 0%, #FFFDF9 14%, #FFFDF9 86%, #F1E3D6 100%);
+      border-left: 1px solid rgba(201, 162, 91, 0.55);
+      border-right: 1px solid rgba(201, 162, 91, 0.55);
+      box-shadow: 0 14px 34px rgba(110, 31, 47, 0.12);
+    }
+    .scroll-paper.snapping {
+      transition: height 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .tassel-handle {
+      cursor: grab;
+      touch-action: none;
+      user-select: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .tassel-handle:active {
+      cursor: grabbing;
+    }
+
+    @keyframes fingerPull {
+      0%, 100% { transform: translateY(0px); opacity: 0.9; }
+      55% { transform: translateY(13px); opacity: 1; }
+    }
+    .finger-cue {
+      animation: fingerPull 1.8s ease-in-out infinite;
+    }
+
+    /* 3D Swipeable Carousels */
+    .carousel-stage {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      touch-action: pan-y;
+      user-select: none;
+    }
+    .carousel-card-3d {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      width: 82%;
+      max-width: 332px;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.55s ease;
+      will-change: transform, opacity;
+    }
+
+    /* Animated Map Route */
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -36; }
+    }
+    .route-dash {
+      stroke-dasharray: 6 6;
+      animation: dashFlow 1.8s linear infinite;
+    }
+
+    @keyframes pinPulse {
+      0%, 100% { transform: scale(1); opacity: 0.55; }
+      50% { transform: scale(1.75); opacity: 0; }
+    }
+    .pin-pulse {
+      transform-origin: center;
+      animation: pinPulse 2s ease-out infinite;
+    }
+
+    /* Twinkling Sparkles */
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; transform: scale(0.75); }
+      50% { opacity: 1; transform: scale(1.2); }
+    }
+    .sparkle {
+      animation: twinkle 2.8s ease-in-out infinite;
+    }
+
+    /* Gentle Float */
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+    .float-slow {
+      animation: gentleFloat 3.4s ease-in-out infinite;
+    }
+
+    /* Pulse ring for Tap Book */
+    @keyframes pulseRing {
+      0% { transform: scale(0.92); opacity: 0.7; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+    .pulse-ring {
+      animation: pulseRing 2.1s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    /* Toast Notification */
+    #toast {
+      position: fixed;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #4D1320;
+      color: #FAF4EF;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 12px;
+      border: 1px solid rgba(201, 162, 91, 0.6);
+      box-shadow: 0 10px 26px rgba(56, 12, 22, 0.28);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      z-index: 9998;
+      white-space: nowrap;
+    }
+    #toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Petal Canvas */
+    #petal-canvas {
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 440px;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 30;
+    }
+
+    /* Music Equalizer Bars */
+    @keyframes eqBar {
+      0%, 100% { height: 4px; }
+      50% { height: 13px; }
+    }
+    .eq-playing .eq-1 { animation: eqBar 0.75s ease-in-out infinite; }
+    .eq-playing .eq-2 { animation: eqBar 0.55s ease-in-out infinite 0.15s; }
+    .eq-playing .eq-3 { animation: eqBar 0.85s ease-in-out infinite 0.3s; }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================
+       ALWAYS-VISIBLE PINNED TOP BAR (ENGLISH | اُردو + MUSIC)
+  ========================================================== -->
+  <nav id="top-pill-bar" aria-label="Language and Music Controls">
+    <!-- Globe Icon -->
+    <svg class="w-4 h-4 text-goldDark shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <circle cx="12" cy="12" r="9.5" />
+      <path d="M2.5 12h19M12 2.5a14 14 0 0 1 0 19M12 2.5a14 14 0 0 0 0 19" />
+    </svg>
+
+    <!-- Two-button Language Switcher -->
+    <div class="flex items-center bg-blush/90 rounded-full p-0.5 border border-gold/35">
+      <button id="btn-lang-en" type="button" onclick="applyLanguage('en')" class="lang-seg-btn active">
+        English
+      </button>
+      <button id="btn-lang-ur" type="button" onclick="applyLanguage('ur')" class="lang-seg-btn font-urdu text-sm px-3">
+        اُردو
+      </button>
+    </div>
+
+    <span class="w-px h-5 bg-gold/40 mx-0.5"></span>
+
+    <!-- Compact Music Play/Pause Button -->
+    <button
+      id="music-btn"
+      type="button"
+      onclick="toggleMusic()"
+      class="w-8 h-8 rounded-full bg-blush/90 border border-gold/50 flex items-center justify-center text-wine hover:bg-blushDeep transition shrink-0"
+      aria-label="Toggle Background Music"
+      title="Play / Pause Music"
+    >
+      <div id="music-bars" class="flex items-end gap-[2.5px] h-3.5">
+        <span class="eq-1 w-[2px] h-1.5 bg-wine rounded-full"></span>
+        <span class="eq-2 w-[2px] h-3 bg-wine rounded-full"></span>
+        <span class="eq-3 w-[2px] h-2 bg-wine rounded-full"></span>
+      </div>
+    </button>
+  </nav>
+
+  <!-- =========================================================
+       PRELOADER (FLORAL ROSE WREATH — NO STAR SYMBOLS)
+  ========================================================== -->
+  <div id="preloader" aria-label="Loading invitation">
+    <div class="relative w-20 h-20 flex items-center justify-center mb-3">
+      <svg class="w-20 h-20" viewBox="0 0 90 90" fill="none">
+        <circle cx="45" cy="45" r="34" stroke="#C9A25B" stroke-width="1.2" stroke-dasharray="4 4" />
+        <circle cx="45" cy="45" r="28" stroke="#E5C98B" stroke-width="1" />
+        <!-- Botanical leaves -->
+        <path d="M45 11 C49 14, 52 14, 55 12 C51 16, 48 16, 45 14 Z" fill="#C9A25B" />
+        <path d="M45 79 C41 76, 38 76, 35 78 C39 74, 42 74, 45 76 Z" fill="#C9A25B" />
+        <circle cx="45" cy="11" r="2.2" fill="#D998A6" />
+        <circle cx="45" cy="79" r="2.2" fill="#D998A6" />
+      </svg>
+      <span class="absolute font-serif italic text-wine text-lg font-semibold">A &amp; A</span>
+    </div>
+    <p class="font-arabic text-wine text-base">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+    <p class="text-[11px] text-muted mt-1 tracking-wider">Preparing Invitation…</p>
+  </div>
+
+  <!-- =========================================================
+       3D WINE-VELVET BOOK OPENING OVERLAY
+  ========================================================== -->
+  <div id="book-overlay" role="dialog" aria-label="Wedding Invitation Book Cover">
+    <!-- Ambient soft blush & champagne glow -->
+    <div class="absolute -top-10 -left-10 w-44 h-44 rounded-full opacity-55 pointer-events-none" style="background: radial-gradient(circle, #D99AA6 0%, #B55B6C 45%, transparent 72%); filter: blur(18px);"></div>
+    <div class="absolute -bottom-12 -right-8 w-52 h-52 rounded-full opacity-50 pointer-events-none" style="background: radial-gradient(circle, #C87B8A 0%, #6E1F2F 45%, transparent 72%); filter: blur(22px);"></div>
+
+    <!-- 3D Book -->
+    <div id="book-scene" class="book-scene" onclick="openBook()" role="button" tabindex="0" aria-label="Tap the book to open">
+      <div class="book-3d">
+        <!-- Inner cream page preview -->
+        <div class="book-pages">
+          <p class="font-arabic text-wine text-base mb-2">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+          <p class="font-serif text-wine text-xl font-semibold">Ather &amp; Asra</p>
+          <p class="text-[11px] text-muted mt-1">23 December 2026</p>
+        </div>
+
+        <!-- Front Wine-Velvet Cover -->
+        <div class="book-cover flex flex-col items-center justify-between p-5 text-center">
+          <div class="book-spine-crease"></div>
+
+          <!-- Double Gold Filigree Border -->
+          <div class="absolute inset-2.5 border border-gold/70 rounded-[4px_10px_10px_4px] pointer-events-none"></div>
+          <div class="absolute inset-4 border border-gold/30 rounded-[3px_8px_8px_3px] pointer-events-none"></div>
+
+          <!-- Corner Filigree Accents -->
+          <svg class="absolute top-3.5 left-5 w-5 h-5 text-goldLight/80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path d="M2 12V2h10M5 12V5h7" />
+          </svg>
+          <svg class="absolute top-3.5 right-3.5 w-5 h-5 text-goldLight/80 rotate-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path d="M2 12V2h10M5 12V5h7" />
+          </svg>
+          <svg class="absolute bottom-3.5 left-5 w-5 h-5 text-goldLight/80 -rotate-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path d="M2 12V2h10M5 12V5h7" />
+          </svg>
+          <svg class="absolute bottom-3.5 right-3.5 w-5 h-5 text-goldLight/80 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path d="M2 12V2h10M5 12V5h7" />
+          </svg>
+
+          <!-- Top Arabic Bismillah -->
+          <div class="relative z-10 mt-3 pl-2">
+            <p class="font-arabic text-goldLight text-[15px] tracking-normal opacity-95">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+          </div>
+
+          <!-- Center Botanical Floral Wreath with Serif "A & A" Monogram (ZERO STAR SYMBOLS) -->
+          <div class="relative z-10 my-auto pl-2 flex flex-col items-center">
+            <div class="relative w-28 h-28 flex items-center justify-center">
+              <svg class="w-28 h-28" viewBox="0 0 120 120" fill="none">
+                <!-- Soft double botanical rings -->
+                <circle cx="60" cy="60" r="46" stroke="#E5C98B" stroke-width="1.2" stroke-opacity="0.75" />
+                <circle cx="60" cy="60" r="41" stroke="#C9A25B" stroke-width="0.8" stroke-opacity="0.5" />
+                <!-- Delicate leaves along left & right arcs -->
+                <path d="M18 48 C13 42, 14 35, 20 33 C21 39, 20 44, 18 48 Z" fill="#E5C98B" fill-opacity="0.8" />
+                <path d="M16 62 C11 58, 11 51, 17 49 C18 54, 18 58, 16 62 Z" fill="#C9A25B" fill-opacity="0.75" />
+                <path d="M22 76 C16 74, 15 67, 20 64 C22 68, 22 72, 22 76 Z" fill="#E5C98B" fill-opacity="0.8" />
+                <path d="M102 48 C107 42, 106 35, 100 33 C99 39, 100 44, 102 48 Z" fill="#E5C98B" fill-opacity="0.8" />
+                <path d="M104 62 C109 58, 109 51, 103 49 C102 54, 102 58, 104 62 Z" fill="#C9A25B" fill-opacity="0.75" />
+                <path d="M98 76 C104 74, 105 67, 100 64 C98 68, 98 72, 98 76 Z" fill="#E5C98B" fill-opacity="0.8" />
+                <!-- Top & Bottom tiny blush rose buds -->
+                <circle cx="60" cy="14" r="4" fill="#EBBAC4" />
+                <circle cx="60" cy="14" r="2" fill="#B55B6C" />
+                <circle cx="60" cy="106" r="4" fill="#EBBAC4" />
+                <circle cx="60" cy="106" r="2" fill="#B55B6C" />
+              </svg>
+              <span class="absolute font-serif italic text-goldLight text-[26px] font-semibold tracking-wide">A &amp; A</span>
+            </div>
+
+            <p class="mt-3 font-serif italic text-goldLight text-[11px] tracking-[0.22em] uppercase" data-i18n="cover_subtitle">
+              Nikah Invitation
+            </p>
+            <h1 class="mt-1 font-serif text-goldLight text-2xl font-semibold tracking-wide" data-i18n="cover_names">
+              Ather &amp; Asra
+            </h1>
+            <div class="w-12 h-px bg-gradient-to-r from-transparent via-gold to-transparent my-2"></div>
+            <p class="text-[10px] text-goldLight/85 tracking-[0.18em] uppercase" data-i18n="cover_city">
+              Hyderabad • Dec 2026
+            </p>
+          </div>
+
+          <!-- Bottom Blush Rose Accent -->
+          <div class="relative z-10 mb-1 pl-2 flex items-center gap-1.5 opacity-90">
+            <span class="w-2 h-2 rounded-full bg-rose-300/80"></span>
+            <span class="w-3 h-3 rounded-full bg-rose-200/90"></span>
+            <span class="w-2 h-2 rounded-full bg-goldLight/80"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tap Indicator -->
+    <button type="button" onclick="openBook()" class="mt-8 flex flex-col items-center gap-2.5 z-20 focus:outline-none">
+      <span class="relative w-10 h-10 rounded-full border border-wine/40 flex items-center justify-center">
+        <span class="pulse-ring absolute inset-0 rounded-full border border-wine/45"></span>
+        <span class="w-2.5 h-2.5 rounded-full bg-wine"></span>
+      </span>
+      <span class="text-[11px] font-medium tracking-[0.2em] uppercase text-wine" data-i18n="tap_to_open">
+        Tap the book to open
+      </span>
+    </button>
+  </div>
+
+  <!-- Toast Message -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Petal & Confetti Canvas -->
+  <canvas id="petal-canvas"></canvas>
+
+  <!-- =========================================================
+       FIXED HANGING MUGHAL LANTERNS & CORNER ROSES (PARALLAX)
+  ========================================================== -->
+  <div class="fanoos-bar" aria-hidden="true">
+    <div class="fanoos-swing flex items-start" data-swing="1">
+      <svg class="w-8 h-22 drop-shadow-sm" viewBox="0 0 40 104" fill="none">
+        <line x1="20" y1="0" x2="20" y2="30" stroke="#C9A25B" stroke-width="1.2" />
+        <circle cx="20" cy="14" r="2.6" fill="#FAF4EF" stroke="#C9A25B" stroke-width="0.9" />
+        <path d="M14 34 L20 28 L26 34 Z" fill="#C9A25B" />
+        <path d="M12 34 H28 L25 56 H15 Z" fill="url(#lanternGlow)" stroke="#9E7835" stroke-width="1.2" />
+        <path d="M15 56 L20 62 L25 56 Z" fill="#C9A25B" />
+        <line x1="20" y1="62" x2="20" y2="74" stroke="#6E1F2F" stroke-width="1.3" />
+        <circle cx="20" cy="75" r="2.3" fill="#6E1F2F" />
+        <defs>
+          <radialGradient id="lanternGlow" cx="50%" cy="45%" r="55%">
+            <stop offset="0%" stop-color="#FFF8D6" />
+            <stop offset="100%" stop-color="#E5C98B" />
+          </radialGradient>
+        </defs>
+      </svg>
+    </div>
+
+    <div class="fanoos-swing flex items-start" data-swing="-1">
+      <svg class="w-7 h-20 drop-shadow-sm" viewBox="0 0 40 94" fill="none">
+        <line x1="20" y1="0" x2="20" y2="24" stroke="#C9A25B" stroke-width="1.2" />
+        <circle cx="20" cy="11" r="2.5" fill="#FAF4EF" stroke="#C9A25B" stroke-width="0.9" />
+        <path d="M15 28 L20 22 L25 28 Z" fill="#C9A25B" />
+        <path d="M13 28 H27 L24 48 H16 Z" fill="#F5DFAA" stroke="#9E7835" stroke-width="1.2" />
+        <path d="M16 48 L20 54 L24 48 Z" fill="#C9A25B" />
+        <line x1="20" y1="54" x2="20" y2="64" stroke="#6E1F2F" stroke-width="1.2" />
+      </svg>
+    </div>
+  </div>
+
+  <!-- Fixed Decorative Corner Roses -->
+  <div id="rose-tl" class="corner-rose -top-5 -left-5 w-24 h-24 opacity-80" aria-hidden="true">
+    <svg viewBox="0 0 120 120" fill="none">
+      <circle cx="38" cy="40" r="28" fill="#E8BCC5" />
+      <circle cx="34" cy="36" r="21" fill="#D897A6" />
+      <circle cx="36" cy="38" r="13" fill="#B4586C" />
+      <circle cx="36" cy="38" r="6" fill="#6E1F2F" />
+      <ellipse cx="68" cy="28" rx="14" ry="8" transform="rotate(-25 68 28)" fill="#96A88C" fill-opacity="0.7" />
+      <circle cx="62" cy="56" r="14" fill="#F3D6DC" />
+      <circle cx="62" cy="56" r="7" fill="#D997A5" />
+    </svg>
+  </div>
+  <div id="rose-br" class="corner-rose -bottom-6 -right-6 w-28 h-28 opacity-75" aria-hidden="true">
+    <svg viewBox="0 0 120 120" fill="none">
+      <ellipse cx="42" cy="84" rx="16" ry="9" transform="rotate(20 42 84)" fill="#8FA384" fill-opacity="0.65" />
+      <circle cx="80" cy="78" r="30" fill="#E6B6C0" />
+      <circle cx="82" cy="76" r="22" fill="#CF8696" />
+      <circle cx="82" cy="76" r="13" fill="#9E4256" />
+      <circle cx="82" cy="76" r="6" fill="#6E1F2F" />
+      <circle cx="52" cy="58" r="13" fill="#F4DCE1" />
+    </svg>
+  </div>
+
+  <!-- =========================================================
+       MAIN CONTINUOUS INVITATION SHELL
+  ========================================================== -->
+  <main class="invite-shell relative z-10">
+
+    <!-- =======================================================
+         SECTION 1 & 2: FIRST PAGE (FULL 100svh, CENTERED)
+    ======================================================== -->
+    <section id="hero-section" class="relative min-h-[100svh] flex flex-col items-center justify-center px-5 pt-16 pb-8">
+      <div class="mughal-arch w-full max-w-[368px] min-h-[80svh] flex flex-col items-center justify-between px-5 py-8 text-center relative bg-ivory">
+        <!-- Soft Illustrated Watercolor Blush-Gold Botanical Rose Arch Backdrop (NO REAL PHOTOS) -->
+        <div class="absolute inset-0 z-0 pointer-events-none"
+             style="background:
+               radial-gradient(circle at 18% 15%, rgba(235, 190, 200, 0.42) 0%, transparent 48%),
+               radial-gradient(circle at 82% 22%, rgba(229, 201, 139, 0.32) 0%, transparent 46%),
+               radial-gradient(circle at 50% 88%, rgba(235, 190, 200, 0.36) 0%, transparent 52%),
+               linear-gradient(180deg, #FDF9F6 0%, #FAF4EF 52%, #F6EAE4 100%);">
+          <!-- Subtle inline botanical watercolor flourish -->
+          <svg class="w-full h-full opacity-35" viewBox="0 0 360 620" fill="none" preserveAspectRatio="xMidYMid slice">
+            <path d="M180 28 C120 28, 42 86, 42 185 V592 H318 V185 C318 86, 240 28, 180 28 Z" stroke="#C9A25B" stroke-width="0.9" stroke-dasharray="3 4" />
+            <!-- Soft corner roses inside arch -->
+            <circle cx="58" cy="560" r="34" fill="#E8BDC7" fill-opacity="0.45" />
+            <circle cx="48" cy="570" r="20" fill="#D58FA0" fill-opacity="0.35" />
+            <circle cx="305" cy="555" r="32" fill="#E5C98B" fill-opacity="0.32" />
+            <ellipse cx="92" cy="545" rx="18" ry="8" transform="rotate(-28 92 545)" fill="#9EB093" fill-opacity="0.32" />
+            <ellipse cx="272" cy="542" rx="18" ry="8" transform="rotate(28 272 542)" fill="#9EB093" fill-opacity="0.32" />
+          </svg>
+        </div>
+
+        <!-- Top Arabic Bismillah & Delicate Botanical Flourish -->
+        <div class="relative z-10 flex flex-col items-center mt-2">
+          <p class="font-arabic text-wine text-[20px] leading-relaxed drop-shadow-sm">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+          <svg class="w-28 h-4 mt-1 text-gold" viewBox="0 0 120 18" fill="none">
+            <path d="M6 9 H48 M72 9 H114" stroke="currentColor" stroke-width="1" stroke-opacity="0.7" />
+            <path d="M52 9 C56 5, 64 5, 68 9 C64 13, 56 13, 52 9 Z" fill="#C9A25B" fill-opacity="0.75" />
+            <circle cx="60" cy="9" r="2.2" fill="#6E1F2F" />
+          </svg>
+        </div>
+
+        <!-- Couple Names & Parents -->
+        <div class="relative z-10 my-auto py-3 w-full">
+          <p class="text-[10px] tracking-[0.2em] uppercase text-goldDark font-medium mb-4 px-2 leading-relaxed" data-i18n="hero_bismillah_sub">
+            With the blessings of Allah (SWT) &amp; together with their families
+          </p>
+
+          <!-- Groom Name (Word-safe, never splits mid-word) -->
+          <h2 id="groom-name" class="font-serif hero-name-title px-1">
+            Mohammed Ather Hussain
+          </h2>
+          <p class="text-[10px] uppercase tracking-[0.16em] text-muted mt-1.5" data-i18n="groom_son_of">
+            Son of
+          </p>
+          <p class="text-[13px] font-medium text-ink mt-0.5" data-i18n="groom_father">
+            Mohammed Zaheer Hussain Sahab
+          </p>
+
+          <!-- Gold "&" Flourish -->
+          <div class="my-3.5 flex items-center justify-center gap-3">
+            <span class="w-10 h-px bg-gradient-to-r from-transparent to-gold"></span>
+            <span class="font-serif italic text-2xl text-goldDark">&amp;</span>
+            <span class="w-10 h-px bg-gradient-to-l from-transparent to-gold"></span>
+          </div>
+
+          <!-- Bride Name -->
+          <h2 id="bride-name" class="font-serif hero-name-title px-1">
+            Asra Khanam
+          </h2>
+          <p class="text-[10px] uppercase tracking-[0.16em] text-muted mt-1.5" data-i18n="bride_daughter_of">
+            Daughter of
+          </p>
+          <p class="text-[13px] font-medium text-ink mt-0.5" data-i18n="bride_father">
+            Mahmood Khan Sahab
+          </p>
+
+          <p class="font-serif italic text-[14px] text-ink/90 mt-5 max-w-[270px] mx-auto leading-relaxed" data-i18n="invite_line">
+            cordially invite you to grace the auspicious occasion of their wedding
+          </p>
+        </div>
+
+        <!-- Scroll Down Cue -->
+        <a href="#save-the-date" class="relative z-10 flex flex-col items-center gap-1 text-muted hover:text-wine transition">
+          <span class="text-[9px] tracking-[0.26em] uppercase" data-i18n="scroll_label">Scroll</span>
+          <svg class="w-5 h-5 animate-bounce text-goldDark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M6 9l6 6 6-6" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 3: SAVE THE DATE — PULL TO REVEAL SCROLL
+    ======================================================== -->
+    <section id="save-the-date" class="relative px-6 py-14 text-center reveal-up">
+      <p class="text-[10px] tracking-[0.26em] uppercase text-goldDark font-medium" data-i18n="save_the_date">
+        Save the Date
+      </p>
+      <h2 class="font-serif text-3xl text-wine font-semibold mt-1" data-i18n="pull_to_reveal">
+        Pull to Reveal
+      </h2>
+
+      <!-- Interactive Scroll Container -->
+      <div class="mt-7 max-w-[310px] mx-auto flex flex-col items-center relative">
+        <!-- Top Gold Rod -->
+        <div class="gold-rod w-full z-20"></div>
+
+        <!-- Unrolling Ivory Parchment Scroll -->
+        <div id="scroll-paper" class="scroll-paper w-[88%] relative z-10">
+          <div class="p-5 flex flex-col items-center justify-center min-h-[282px] relative">
+            <div class="absolute inset-2.5 border border-gold/55 pointer-events-none"></div>
+            <div class="absolute inset-3.5 border border-gold/25 pointer-events-none"></div>
+
+            <!-- Corner Rose Accents -->
+            <span class="absolute top-2 left-2 w-4 h-4 rounded-full bg-rose-200/80 border border-rose-300/70"></span>
+            <span class="absolute bottom-2 right-2 w-4 h-4 rounded-full bg-rose-200/80 border border-rose-300/70"></span>
+
+            <!-- Arabic Bismillah Crest (NO STAR SYMBOL) -->
+            <p class="font-arabic text-wine text-base mb-1">بِسْمِ اللَّهِ</p>
+            <svg class="w-20 h-3 mb-2 text-gold" viewBox="0 0 80 12" fill="none">
+              <path d="M4 6 H30 M50 6 H76" stroke="currentColor" stroke-width="1" />
+              <circle cx="40" cy="6" r="2.5" fill="#D58FA0" />
+            </svg>
+
+            <p class="text-[10px] tracking-[0.26em] uppercase text-goldDark font-semibold" data-i18n="shadi_day">
+              Wednesday
+            </p>
+            <p class="font-serif text-5xl font-bold text-wine my-1 leading-none">23</p>
+            <p class="font-serif italic text-xl text-ink" data-i18n="shadi_month_year">
+              December 2026
+            </p>
+
+            <div class="w-12 h-px bg-gold/60 my-2.5"></div>
+
+            <p class="text-xs font-semibold text-wine" data-i18n="shadi_time_short">
+              Shadi • Sharp 9:00 PM
+            </p>
+            <p class="text-[11px] text-muted mt-0.5" data-i18n="shadi_venue_short">
+              Qamar Pavilion Convention Hall
+            </p>
+          </div>
+        </div>
+
+        <!-- Bottom Gold Rod -->
+        <div class="gold-rod w-full z-20 -mt-1"></div>
+
+        <!-- Hanging Wine-and-Gold Silk Tassel -->
+        <div id="tassel-handle" class="tassel-handle -mt-0.5 z-20 pt-0.5" role="button" tabindex="0" aria-label="Drag or tap tassel to unroll scroll">
+          <div class="w-[2px] h-7 bg-gradient-to-b from-goldDark to-gold"></div>
+          <div class="w-4 h-4 rounded-full bg-gradient-to-br from-wine to-wineDeep border border-gold/80 shadow-sm"></div>
+          <div class="w-3.5 h-1.5 bg-gold rounded-sm -mt-0.5"></div>
+          <div class="flex gap-[2px] -mt-0.5">
+            <span class="w-[2px] h-9 bg-wine rounded-b-full"></span>
+            <span class="w-[2px] h-10 bg-wineDark rounded-b-full"></span>
+            <span class="w-[2px] h-11 bg-goldDark rounded-b-full"></span>
+            <span class="w-[2px] h-10 bg-wine rounded-b-full"></span>
+            <span class="w-[2px] h-9 bg-wineDark rounded-b-full"></span>
+          </div>
+          <!-- Animated Finger Cue -->
+          <div id="finger-cue" class="finger-cue mt-1.5 flex items-center gap-1.5 bg-ivory/95 border border-gold/50 px-3.5 py-1 rounded-full shadow-sm">
+            <span class="text-sm">👇</span>
+            <span class="text-[10px] font-medium text-wine tracking-wide" data-i18n="drag_tassel">
+              Drag or tap the tassel down
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Countdown + Add to Calendar -->
+      <div class="mt-7">
+        <div id="countdown-row" class="inline-flex items-center justify-center gap-3 px-5 py-2.5 rounded-2xl bg-ivory/90 border border-gold/45 shadow-sm" dir="ltr">
+          <div class="text-center">
+            <span id="cd-days" class="font-serif text-xl font-bold text-wine">00</span>
+            <span class="block text-[9px] uppercase tracking-widest text-muted" data-i18n="cd_days">Days</span>
+          </div>
+          <span class="text-gold font-bold">•</span>
+          <div class="text-center">
+            <span id="cd-hrs" class="font-serif text-xl font-bold text-wine">00</span>
+            <span class="block text-[9px] uppercase tracking-widest text-muted" data-i18n="cd_hrs">Hrs</span>
+          </div>
+          <span class="text-gold font-bold">•</span>
+          <div class="text-center">
+            <span id="cd-min" class="font-serif text-xl font-bold text-wine">00</span>
+            <span class="block text-[9px] uppercase tracking-widest text-muted" data-i18n="cd_min">Min</span>
+          </div>
+          <span class="text-gold font-bold">•</span>
+          <div class="text-center">
+            <span id="cd-sec" class="font-serif text-xl font-bold text-wine">00</span>
+            <span class="block text-[9px] uppercase tracking-widest text-muted" data-i18n="cd_sec">Sec</span>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <button
+            type="button"
+            onclick="downloadCalendar()"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-wine text-ivory text-xs font-medium tracking-wider uppercase shadow-md hover:bg-wineDark active:scale-95 transition"
+          >
+            <svg class="w-4 h-4 text-goldLight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="5" width="18" height="16" rx="2" />
+              <path d="M16 3v4M8 3v4M3 10h18" />
+            </svg>
+            <span data-i18n="add_to_calendar">Add to Calendar</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 4: WEDDING FESTIVITIES — 3D SWIPEABLE CAROUSEL
+         (NO ATTIRE / NO DRESS CODE / NO COLOR SWATCHES)
+    ======================================================== -->
+    <section id="festivities-section" class="relative py-12 reveal-up">
+      <div class="text-center px-6 mb-6">
+        <p class="text-[10px] tracking-[0.26em] uppercase text-goldDark font-medium" data-i18n="festivities_kicker">
+          Celebrations
+        </p>
+        <h2 class="font-serif text-3xl text-wine font-semibold mt-1" data-i18n="festivities_title">
+          Wedding Festivities
+        </h2>
+        <p class="text-xs text-muted mt-1" data-i18n="swipe_hint">Swipe or tap arrows to explore</p>
+      </div>
+
+      <!-- 3D Event Carousel Stage -->
+      <div id="events-stage" class="carousel-stage h-[375px]"></div>
+
+      <!-- Controls & Dots -->
+      <div class="flex items-center justify-center gap-4 mt-4" dir="ltr">
+        <button type="button" onclick="stepEvents(-1)" class="w-9 h-9 rounded-full bg-ivory border border-gold/60 text-wine flex items-center justify-center shadow-sm hover:bg-blush transition" aria-label="Previous event">
+          ‹
+        </button>
+        <div id="events-dots" class="flex items-center gap-2"></div>
+        <button type="button" onclick="stepEvents(1)" class="w-9 h-9 rounded-full bg-ivory border border-gold/60 text-wine flex items-center justify-center shadow-sm hover:bg-blush transition" aria-label="Next event">
+          ›
+        </button>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 5: GRAND WALIMA SPOTLIGHT CARD (NO DRESS CODE)
+    ======================================================== -->
+    <section class="relative px-6 py-10 reveal-up">
+      <div class="relative rounded-[28px] p-7 text-center overflow-hidden shadow-2xl border border-gold/55"
+           style="background: radial-gradient(circle at 25% 15%, #84283B 0%, #6E1F2F 52%, #48111D 100%);">
+        <div class="absolute inset-3 rounded-[20px] border border-gold/35 pointer-events-none"></div>
+
+        <!-- Subtle Twinkling Gold Sparkles -->
+        <span class="sparkle absolute top-7 left-7 text-goldLight text-xs">✦</span>
+        <span class="sparkle absolute top-14 right-9 text-goldLight text-[10px]" style="animation-delay: 0.9s;">✦</span>
+        <span class="sparkle absolute bottom-12 left-10 text-goldLight text-[10px]" style="animation-delay: 1.5s;">✦</span>
+        <span class="sparkle absolute bottom-8 right-8 text-goldLight text-xs" style="animation-delay: 0.4s;">✦</span>
+
+        <!-- Illustrated Blush Roses in Opposite Corners -->
+        <svg class="absolute -top-3 -right-3 w-20 h-20 opacity-75 pointer-events-none" viewBox="0 0 80 80" fill="none">
+          <circle cx="54" cy="26" r="18" fill="#E8B8C3" fill-opacity="0.45" />
+          <circle cx="56" cy="24" r="11" fill="#D58FA0" fill-opacity="0.55" />
+          <circle cx="56" cy="24" r="5" fill="#FAF4EF" fill-opacity="0.4" />
+        </svg>
+        <svg class="absolute -bottom-3 -left-3 w-20 h-20 opacity-75 pointer-events-none" viewBox="0 0 80 80" fill="none">
+          <circle cx="26" cy="54" r="18" fill="#E8B8C3" fill-opacity="0.45" />
+          <circle cx="24" cy="56" r="11" fill="#D58FA0" fill-opacity="0.55" />
+          <circle cx="24" cy="56" r="5" fill="#FAF4EF" fill-opacity="0.4" />
+        </svg>
+
+        <p class="relative z-10 text-[10px] tracking-[0.24em] uppercase text-goldLight/90" data-i18n="walima_spot_kicker">
+          You Are Cordially Invited To The
+        </p>
+        <h3 class="relative z-10 font-serif text-3xl text-goldLight font-semibold mt-1.5" data-i18n="walima_spot_title">
+          Dawat-e-Walima
+        </h3>
+
+        <div class="relative z-10 w-16 h-px bg-gradient-to-r from-transparent via-gold to-transparent mx-auto my-4"></div>
+
+        <p class="relative z-10 font-serif text-xl text-ivory" data-i18n="walima_date_full">
+          Friday, 25 December 2026
+        </p>
+        <p class="relative z-10 text-xs text-goldLight mt-1.5 font-medium" data-i18n="walima_venue_full">
+          Manda Yadav Reddy Gardens, Hyderabad
+        </p>
+
+        <div class="relative z-10 mt-5 px-4 py-3 rounded-2xl bg-black/15 border border-gold/25">
+          <p class="font-serif italic text-xs text-ivory/90 leading-relaxed" data-i18n="walima_hospitality">
+            Followed by Dinner • Your presence &amp; duas are our greatest gift
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 7: HOW TO REACH — MULTI-VENUE LOCATION CARD
+    ======================================================== -->
+    <section id="location-section" class="relative px-6 py-12 text-center reveal-up">
+      <p class="text-[10px] tracking-[0.26em] uppercase text-goldDark font-medium" data-i18n="location_kicker">
+        Location
+      </p>
+      <h2 class="font-serif text-3xl text-wine font-semibold mt-1" data-i18n="location_title">
+        How to Reach
+      </h2>
+
+      <!-- 3-Venue Switcher Tabs -->
+      <div class="mt-5 inline-flex p-1 rounded-full bg-blush border border-gold/45 shadow-inner">
+        <button type="button" onclick="selectVenue('sanchak')" id="tab-sanchak" class="venue-tab px-4 py-1.5 rounded-full text-xs font-medium transition text-wine">
+          <span data-i18n="tab_sanchak">Sanchak</span>
+        </button>
+        <button type="button" onclick="selectVenue('shadi')" id="tab-shadi" class="venue-tab px-4 py-1.5 rounded-full text-xs font-medium transition bg-wine text-ivory shadow">
+          <span data-i18n="tab_shadi">Shadi</span>
+        </button>
+        <button type="button" onclick="selectVenue('walima')" id="tab-walima" class="venue-tab px-4 py-1.5 rounded-full text-xs font-medium transition text-wine">
+          <span data-i18n="tab_walima">Walima</span>
+        </button>
+      </div>
+
+      <!-- Stylized Paper Map Card -->
+      <a id="map-card-link" href="https://maps.app.goo.gl/vCMioFQbVJrpjs4v6" target="_blank" rel="noopener noreferrer"
+         class="block mt-5 rounded-3xl overflow-hidden border border-gold/55 shadow-lg relative bg-[#F4ECE2]">
+        <svg class="w-full h-48 block" viewBox="0 0 380 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="380" height="190" fill="#F5EDE3" />
+          <path d="M0 30 Q90 10 175 40 T380 25 L380 0 L0 0 Z" fill="#EBE0D2" />
+          <ellipse cx="195" cy="92" rx="68" ry="34" fill="#DFECE8" />
+          <path d="M20 165 Q120 130 220 155 T375 135" stroke="#E4D6C4" stroke-width="10" stroke-linecap="round" />
+          <path d="M40 20 Q95 95 75 185" stroke="#E9DDD0" stroke-width="7" stroke-linecap="round" />
+          <path d="M275 15 Q265 95 310 185" stroke="#E9DDD0" stroke-width="7" stroke-linecap="round" />
+
+          <!-- Animated Dashed Route -->
+          <path d="M72 132 C125 110, 175 140, 232 114 C265 99, 286 84, 305 66"
+                stroke="#6E1F2F" stroke-width="2.6" stroke-linecap="round" class="route-dash" />
+
+          <circle cx="72" cy="132" r="5" fill="#C9A25B" stroke="#FFFDF9" stroke-width="2" />
+
+          <!-- Pulsing Wine-Gold Pin -->
+          <g transform="translate(305, 66)">
+            <circle cx="0" cy="0" r="14" fill="#6E1F2F" class="pin-pulse" />
+            <path d="M0 -24 C-9 -24 -15 -17 -15 -9 C-15 2 0 14 0 14 C0 14 15 2 15 -9 C15 -17 9 -24 0 -24 Z" fill="#6E1F2F" stroke="#E5C98B" stroke-width="1.5" />
+            <circle cx="0" cy="-10" r="4.5" fill="#FAF4EF" />
+          </g>
+
+          <text x="16" y="24" fill="#A28F7D" font-size="9" font-family="Montserrat, sans-serif" letter-spacing="1.5">HYDERABAD</text>
+        </svg>
+
+        <div class="absolute bottom-3 left-3 bg-ivory/95 backdrop-blur px-3.5 py-2 rounded-2xl border border-gold/45 shadow-md text-left max-w-[240px]">
+          <p id="map-pill-title" class="font-serif text-sm font-semibold text-wine truncate">Qamar Pavilion Convention Hall</p>
+          <p class="text-[10px] text-muted" data-i18n="tap_open_maps">Tap to open in Google Maps</p>
+        </div>
+      </a>
+
+      <!-- Selected Venue Details -->
+      <div class="mt-5">
+        <h3 id="venue-name" class="font-serif text-xl font-semibold text-wine">
+          Qamar Pavilion Convention Hall
+        </h3>
+        <p id="venue-address" class="text-xs text-muted mt-1.5 leading-relaxed max-w-[310px] mx-auto">
+          Opp. Subhan Colony, Milardevpally, Chandrayangutta, Bandlaguda, Hyderabad 500005
+        </p>
+
+        <div class="mt-5 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <a id="directions-btn" href="https://maps.app.goo.gl/vCMioFQbVJrpjs4v6" target="_blank" rel="noopener noreferrer"
+             class="w-full sm:w-auto px-6 py-2.5 rounded-full bg-wine text-ivory text-xs font-medium tracking-wider uppercase shadow-md hover:bg-wineDark transition inline-flex items-center justify-center gap-2">
+            <span>➤</span>
+            <span data-i18n="get_directions">Get Directions</span>
+          </a>
+          <button type="button" onclick="copyCurrentAddress()"
+                  class="w-full sm:w-auto px-6 py-2.5 rounded-full bg-ivory text-wine border border-wine/40 text-xs font-medium tracking-wider uppercase hover:bg-blush transition">
+            <span data-i18n="copy_address">Copy Address</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 8: CLOSING SECTION (BOTANICAL ROSE — NO STAR)
+    ======================================================== -->
+    <section class="relative px-6 pt-10 pb-20 text-center reveal-up">
+      <!-- Delicate Botanical Rose Ornament -->
+      <div class="flex items-center justify-center mb-4">
+        <svg class="w-24 h-12" viewBox="0 0 120 56" fill="none">
+          <path d="M12 28 H44 M76 28 H108" stroke="#C9A25B" stroke-width="1" stroke-opacity="0.7" />
+          <ellipse cx="47" cy="28" rx="7" ry="3.5" fill="#9EB093" fill-opacity="0.65" />
+          <ellipse cx="73" cy="28" rx="7" ry="3.5" fill="#9EB093" fill-opacity="0.65" />
+          <circle cx="60" cy="28" r="11" fill="#E8BDC7" />
+          <circle cx="60" cy="28" r="7" fill="#C97B8D" />
+          <circle cx="60" cy="28" r="3" fill="#6E1F2F" />
+        </svg>
+      </div>
+
+      <!-- Arabic Wedding Dua -->
+      <p class="font-arabic text-wine text-xl leading-loose px-2">
+        بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+      </p>
+      <p class="font-serif italic text-xs text-muted mt-1.5 max-w-[300px] mx-auto leading-relaxed" data-i18n="dua_translation">
+        “May Allah bless you both and unite you in goodness.”
+      </p>
+
+      <div class="w-16 h-px bg-gradient-to-r from-transparent via-gold to-transparent mx-auto my-6"></div>
+
+      <h3 class="font-serif text-2xl text-wine font-semibold leading-snug" data-i18n="closing_headline">
+        We look forward to celebrating with you &amp; seeking your duas
+      </h3>
+      <p class="text-xs text-ink/85 mt-2.5 font-medium" data-i18n="closing_families">
+        With love &amp; prayers, The Hussain &amp; Khan Families
+      </p>
+    </section>
+  </main>
+
+  <!-- Local MP3 Audio Element (gracefully falls back to Web Audio if missing) -->
+  <audio id="bg-audio" src="./song.mp3" loop preload="auto"></audio>
+
+  <script>
+    /* =========================================================================
+       1. BILINGUAL DICTIONARY (ENGLISH & FORMAL URDU)
+    ========================================================================= */
+    let currentLang = 'en';
+
+    const I18N = {
+      en: {
+        cover_subtitle: 'Nikah Invitation',
+        cover_names: 'Ather & Asra',
+        cover_city: 'Hyderabad • Dec 2026',
+        tap_to_open: 'Tap the book to open',
+        hero_bismillah_sub: 'With the blessings of Allah (SWT) & together with their families',
+        groom_name: 'Mohammed Ather Hussain',
+        groom_son_of: 'Son of',
+        groom_father: 'Mohammed Zaheer Hussain Sahab',
+        bride_name: 'Asra Khanam',
+        bride_daughter_of: 'Daughter of',
+        bride_father: 'Mahmood Khan Sahab',
+        invite_line: 'cordially invite you to grace the auspicious occasion of their wedding',
+        scroll_label: 'Scroll',
+        save_the_date: 'Save the Date',
+        pull_to_reveal: 'Pull to Reveal',
+        shadi_day: 'Wednesday',
+        shadi_month_year: 'December 2026',
+        shadi_time_short: 'Shadi • Sharp 9:00 PM',
+        shadi_venue_short: 'Qamar Pavilion Convention Hall',
+        drag_tassel: 'Drag or tap the tassel down',
+        scroll_revealed: 'See you on Wednesday, 23 December 2026',
+        cd_days: 'Days',
+        cd_hrs: 'Hrs',
+        cd_min: 'Min',
+        cd_sec: 'Sec',
+        add_to_calendar: 'Add to Calendar',
+        festivities_kicker: 'Celebrations',
+        festivities_title: 'Wedding Festivities',
+        swipe_hint: 'Swipe or tap arrows to explore',
+        walima_spot_kicker: 'You Are Cordially Invited To The',
+        walima_spot_title: 'Dawat-e-Walima',
+        walima_date_full: 'Friday, 25 December 2026',
+        walima_venue_full: 'Manda Yadav Reddy Gardens, Hyderabad',
+        walima_hospitality: 'Followed by Dinner • Your presence & duas are our greatest gift',
+        location_kicker: 'Location',
+        location_title: 'How to Reach',
+        tab_sanchak: 'Sanchak',
+        tab_shadi: 'Shadi',
+        tab_walima: 'Walima',
+        tap_open_maps: 'Tap to open in Google Maps',
+        get_directions: 'Get Directions',
+        copy_address: 'Copy Address',
+        dua_translation: '“May Allah bless you both and unite you in goodness.”',
+        closing_headline: 'We look forward to celebrating with you & seeking your duas',
+        closing_families: 'With love & prayers, The Hussain & Khan Families',
+        toast_copied: 'Copied!',
+        toast_calendar: 'Calendar invite downloaded',
+        open_in_maps: 'Open in Maps'
+      },
+      ur: {
+        cover_subtitle: 'دعوتِ نکاح',
+        cover_names: 'اطہر اور اسراء',
+        cover_city: 'حیدرآباد • دسمبر ۲۰۲۶',
+        tap_to_open: 'کارڈ کھولنے کے لیے ٹیپ کریں',
+        hero_bismillah_sub: 'اللہ تعالیٰ کے فضل و کرم اور اہلِ خانہ کی دعاؤں کے ساتھ',
+        groom_name: 'محمد اطہر حسین',
+        groom_son_of: 'فرزندِ جناب',
+        groom_father: 'محمد ظہیر حسین صاحب',
+        bride_name: 'اسراء خانم',
+        bride_daughter_of: 'دخترِ جناب',
+        bride_father: 'محمود خان صاحب',
+        invite_line: 'اپنی شادی کی پُرمسرت تقریب میں آپ کی شرکت اور دعاؤں کے متمنی ہیں',
+        scroll_label: 'نیچے سکرول کریں',
+        save_the_date: 'تاریخ محفوظ کر لیں',
+        pull_to_reveal: 'تاریخ دیکھنے کے لیے کھینچیں',
+        shadi_day: 'بدھ',
+        shadi_month_year: 'دسمبر ۲۰۲۶',
+        shadi_time_short: 'شادی • ٹھیک رات ۹:۰۰ بجے',
+        shadi_venue_short: 'قمر پویلین کنونشن ہال',
+        drag_tassel: 'ڈوری کو نیچے کھینچیں یا ٹیپ کریں',
+        scroll_revealed: 'ان شاء اللہ بدھ، ۲۳ دسمبر ۲۰۲۶ کو ملاقات ہوگی',
+        cd_days: 'دن',
+        cd_hrs: 'گھنٹے',
+        cd_min: 'منٹ',
+        cd_sec: 'سیکنڈ',
+        add_to_calendar: 'کیلنڈر میں محفوظ کریں',
+        festivities_kicker: 'تقریبات',
+        festivities_title: 'شادی کی تقریبات',
+        swipe_hint: 'مزید دیکھنے کے لیے سوائپ کریں',
+        walima_spot_kicker: 'آپ کو پُرخلوص دعوت ہے',
+        walima_spot_title: 'دعوتِ ولیمہ',
+        walima_date_full: 'جمعہ، ۲۵ دسمبر ۲۰۲۶',
+        walima_venue_full: 'منڈا یادو ریڈی گارڈنز، حیدرآباد',
+        walima_hospitality: 'بعد ازاں دعوتِ طعام • آپ کی تشریف آوری اور دعائیں ہمارے لیے باعثِ برکت ہیں',
+        location_kicker: 'مقام',
+        location_title: 'راستہ اور مقام',
+        tab_sanchak: 'سانچق',
+        tab_shadi: 'شادی',
+        tab_walima: 'ولیمہ',
+        tap_open_maps: 'گوگل میپس میں کھولنے کے لیے ٹیپ کریں',
+        get_directions: 'راستہ دیکھیں',
+        copy_address: 'پتہ کاپی کریں',
+        dua_translation: '”اللہ تعالیٰ تم دونوں کے لیے برکت عطا فرمائے اور تم دونوں کو خیر و بھلائی پر جمع رکھے۔“',
+        closing_headline: 'ہمیں آپ کی تشریف آوری اور دعاؤں کا انتظار رہے گا',
+        closing_families: 'آپ کی دعاؤں کے طالب: حسین اور خان خاندان',
+        toast_copied: 'پتہ کاپی ہو گیا!',
+        toast_calendar: 'کیلنڈر فائل ڈاؤن لوڈ ہو گئی',
+        open_in_maps: 'نقشہ دیکھیں'
+      }
+    };
+
+    /* =========================================================================
+       2. VENUES & FESTIVITIES DATA (NO DRESS CODES)
+    ========================================================================= */
+    const VENUES = {
+      sanchak: {
+        enName: 'Al-Mir Banquet Hall',
+        urName: 'المیر بینکوئٹ ہال',
+        address: 'Mahamood Nagar, Bandlaguda, Chandrayangutta, Hyderabad 500005',
+        mapUrl: 'https://maps.app.goo.gl/weGwsDtonVV6Sgkp9'
+      },
+      shadi: {
+        enName: 'Qamar Pavilion Convention Hall',
+        urName: 'قمر پویلین کنونشن ہال',
+        address: 'Opp. Subhan Colony, Milardevpally, Chandrayangutta, Bandlaguda, Hyderabad 500005',
+        mapUrl: 'https://maps.app.goo.gl/vCMioFQbVJrpjs4v6'
+      },
+      walima: {
+        enName: 'Manda Yadav Reddy Gardens',
+        urName: 'منڈا یادو ریڈی گارڈنز',
+        address: 'Nagarjuna Colony, Brundavan Nagar Colony, Champapet, Hyderabad 500079',
+        mapUrl: 'https://maps.app.goo.gl/DHdyYMEJvJMbGrji6'
+      }
+    };
+
+    const EVENTS = [
+      {
+        key: 'sanchak',
+        enTitle: 'Sanchak',
+        urTitle: 'سانچق',
+        enDate: 'MONDAY • 21 DECEMBER 2026',
+        urDate: 'پیر • ۲۱ دسمبر ۲۰۲۶',
+        enTime: 'Evening Celebrations',
+        urTime: 'شام کی تقریب',
+        enVenue: 'Al-Mir Banquet Hall, Hyderabad',
+        urVenue: 'المیر بینکوئٹ ہال، حیدرآباد',
+        enNote: '',
+        urNote: '',
+        mapUrl: VENUES.sanchak.mapUrl,
+        svgScene: `
+          <svg class="w-full h-36 block" viewBox="0 0 320 144" fill="none">
+            <defs>
+              <linearGradient id="ev1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#8A4B2A"/>
+                <stop offset="65%" stop-color="#C98A4B"/>
+                <stop offset="100%" stop-color="#FAF4EF"/>
+              </linearGradient>
+            </defs>
+            <rect width="320" height="144" fill="url(#ev1)"/>
+            <!-- Hanging warm lanterns -->
+            <line x1="88" y1="0" x2="88" y2="34" stroke="#F5E1B2" stroke-width="1.5"/>
+            <rect x="78" y="34" width="20" height="28" rx="8" fill="#FFF3C4" stroke="#E5C98B" stroke-width="1.5"/>
+            <line x1="160" y1="0" x2="160" y2="24" stroke="#F5E1B2" stroke-width="1.5"/>
+            <rect x="148" y="24" width="24" height="34" rx="10" fill="#FFF6D6" stroke="#E5C98B" stroke-width="1.5"/>
+            <line x1="232" y1="0" x2="232" y2="34" stroke="#F5E1B2" stroke-width="1.5"/>
+            <rect x="222" y="34" width="20" height="28" rx="8" fill="#FFF3C4" stroke="#E5C98B" stroke-width="1.5"/>
+            <!-- Soft floral garland -->
+            <path d="M20 120 Q160 88 300 120" stroke="#E8B8C3" stroke-width="3" stroke-dasharray="6 6" fill="none"/>
+          </svg>
+        `
+      },
+      {
+        key: 'shadi',
+        enTitle: 'Shadi (Nikah & Dinner)',
+        urTitle: 'شادی (نکاح و دعوتِ طعام)',
+        enDate: 'WEDNESDAY • 23 DECEMBER 2026',
+        urDate: 'بدھ • ۲۳ دسمبر ۲۰۲۶',
+        enTime: 'Sharp 9:00 PM',
+        urTime: 'ٹھیک رات ۹:۰۰ بجے',
+        enVenue: 'Qamar Pavilion Convention Hall, Hyderabad',
+        urVenue: 'قمر پویلین کنونشن ہال، حیدرآباد',
+        enNote: 'We kindly request your punctual arrival',
+        urNote: 'براہِ کرم وقت کی پابندی فرمائیں',
+        mapUrl: VENUES.shadi.mapUrl,
+        svgScene: `
+          <svg class="w-full h-36 block" viewBox="0 0 320 144" fill="none">
+            <defs>
+              <linearGradient id="ev2" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#4D1320"/>
+                <stop offset="65%" stop-color="#7B2335"/>
+                <stop offset="100%" stop-color="#FAF4EF"/>
+              </linearGradient>
+            </defs>
+            <rect width="320" height="144" fill="url(#ev2)"/>
+            <!-- Royal Mughal Pavilion Arch -->
+            <path d="M70 132 V62 C70 36, 118 22, 160 18 C202 22, 250 36, 250 62 V132" stroke="#E5C98B" stroke-width="2" fill="rgba(250,244,239,0.08)"/>
+            <!-- Glowing Chandelier -->
+            <line x1="160" y1="0" x2="160" y2="38" stroke="#E5C98B" stroke-width="1.5"/>
+            <path d="M132 48 Q160 66 188 48" stroke="#E5C98B" stroke-width="1.8" fill="none"/>
+            <circle cx="140" cy="48" r="4" fill="#FFF7D4"/>
+            <circle cx="160" cy="54" r="5" fill="#FFF7D4"/>
+            <circle cx="180" cy="48" r="4" fill="#FFF7D4"/>
+          </svg>
+        `
+      },
+      {
+        key: 'walima',
+        enTitle: 'Walima',
+        urTitle: 'دعوتِ ولیمہ',
+        enDate: 'FRIDAY • 25 DECEMBER 2026',
+        urDate: 'جمعہ • ۲۵ دسمبر ۲۰۲۶',
+        enTime: 'Reception Dinner',
+        urTime: 'دعوتِ طعام',
+        enVenue: 'Manda Yadav Reddy Gardens, Hyderabad',
+        urVenue: 'منڈا یادو ریڈی گارڈنز، حیدرآباد',
+        enNote: '',
+        urNote: '',
+        mapUrl: VENUES.walima.mapUrl,
+        svgScene: `
+          <svg class="w-full h-36 block" viewBox="0 0 320 144" fill="none">
+            <defs>
+              <linearGradient id="ev3" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#35253B"/>
+                <stop offset="65%" stop-color="#6B4B5F"/>
+                <stop offset="100%" stop-color="#FAF4EF"/>
+              </linearGradient>
+            </defs>
+            <rect width="320" height="144" fill="url(#ev3)"/>
+            <!-- Soft Crescent Moon -->
+            <path d="M254 24 A16 16 0 1 0 272 44 A12 12 0 1 1 254 24 Z" fill="#F5E1B2"/>
+            <!-- Garden String Lights -->
+            <path d="M10 38 Q160 72 310 34" stroke="#E5C98B" stroke-width="1.2" fill="none"/>
+            <circle cx="72" cy="50" r="3" fill="#FFF6D6"/>
+            <circle cx="132" cy="57" r="3.5" fill="#FFF6D6"/>
+            <circle cx="192" cy="55" r="3" fill="#FFF6D6"/>
+            <circle cx="250" cy="46" r="3" fill="#FFF6D6"/>
+            <!-- Blooming Roses -->
+            <circle cx="52" cy="112" r="14" fill="#E8BDC7" fill-opacity="0.75"/>
+            <circle cx="268" cy="112" r="14" fill="#E8BDC7" fill-opacity="0.75"/>
+          </svg>
+        `
+      }
+    ];
+
+    /* =========================================================================
+       3. LANGUAGE SWITCHER (EN <-> URDU RTL)
+    ========================================================================= */
+    function applyLanguage(lang) {
+      currentLang = lang;
+      const isUr = lang === 'ur';
+      document.documentElement.lang = isUr ? 'ur' : 'en';
+      document.documentElement.dir = isUr ? 'rtl' : 'ltr';
+      document.body.classList.toggle('lang-ur', isUr);
+
+      // Highlight active button in pinned top bar
+      document.getElementById('btn-lang-en').classList.toggle('active', !isUr);
+      document.getElementById('btn-lang-ur').classList.toggle('active', isUr);
+
+      // Update static elements
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (I18N[lang][key]) {
+          el.textContent = I18N[lang][key];
+        }
+      });
+
+      // Update scroll revealed text if already unrolled
+      if (scrollRevealed) {
+        const fingerCue = document.getElementById('finger-cue');
+        fingerCue.innerHTML = `<span class="text-[10px] font-medium text-wine">${I18N[currentLang].scroll_revealed}</span>`;
+      }
+
+      renderHeroNames();
+      renderEventsCarousel();
+      selectVenue(selectedVenueKey);
+    }
+
+    /* =========================================================================
+       4. WORD-SAFE HERO NAME ANIMATION (NO MID-WORD BREAKS, CRISP URDU)
+    ========================================================================= */
+    let heroRevealed = false;
+
+    function renderHeroNames() {
+      const groomEl = document.getElementById('groom-name');
+      const brideEl = document.getElementById('bride-name');
+      const gText = I18N[currentLang].groom_name;
+      const bText = I18N[currentLang].bride_name;
+
+      // CRITICAL URDU FIX: Never split Arabic/Urdu cursive letters
+      if (currentLang === 'ur') {
+        groomEl.innerHTML = `<span class="urdu-fade-name ${heroRevealed ? 'revealed' : ''}">${gText}</span>`;
+        brideEl.innerHTML = `<span class="urdu-fade-name ${heroRevealed ? 'revealed' : ''}">${bText}</span>`;
+        return;
+      }
+
+      // CRITICAL ENGLISH FIX: Wrap every word in .word-nowrap so words NEVER split mid-word
+      const buildWordSafeSpans = (text) =>
+        text
+          .split(' ')
+          .map((word) => {
+            const letters = word
+              .split('')
+              .map((ch) => `<span class="letter-char ${heroRevealed ? 'revealed' : ''}">${ch}</span>`)
+              .join('');
+            return `<span class="word-nowrap">${letters}</span>`;
+          })
+          .join(' ');
+
+      groomEl.innerHTML = buildWordSafeSpans(gText);
+      brideEl.innerHTML = buildWordSafeSpans(bText);
+    }
+
+    function animateHeroNames() {
+      heroRevealed = true;
+      if (currentLang === 'ur') {
+        document.querySelectorAll('.urdu-fade-name').forEach((el, i) => {
+          setTimeout(() => el.classList.add('revealed'), i * 240);
+        });
+        return;
+      }
+      const chars = document.querySelectorAll('#groom-name .letter-char, #bride-name .letter-char');
+      chars.forEach((span, idx) => {
+        setTimeout(() => span.classList.add('revealed'), idx * 28);
+      });
+    }
+
+    /* =========================================================================
+       5. 3D BOOK OPENING & AUDIO SYSTEM (MP3 + WEB AUDIO HARP FALLBACK)
+    ========================================================================= */
+    let bookOpened = false;
+    let isMusicPlaying = false;
+    let useSynthFallback = false;
+    let audioCtx = null;
+    let synthInterval = null;
+    let masterGain = null;
+
+    function openBook() {
+      if (bookOpened) return;
+      bookOpened = true;
+      document.getElementById('book-scene').classList.add('opening');
+
+      startMusic();
+      spawnPetalBurst(34);
+
+      setTimeout(() => {
+        document.getElementById('book-overlay').classList.add('opened');
+        animateHeroNames();
+      }, 680);
+    }
+
+    function startMusic() {
+      const audio = document.getElementById('bg-audio');
+      if (!useSynthFallback) {
+        audio.volume = 0;
+        const p = audio.play();
+        if (p !== undefined) {
+          p.then(() => {
+            isMusicPlaying = true;
+            updateMusicUI();
+            let vol = 0;
+            const fade = setInterval(() => {
+              vol = Math.min(0.6, vol + 0.05);
+              audio.volume = vol;
+              if (vol >= 0.6) clearInterval(fade);
+            }, 120);
+          }).catch(() => {
+            useSynthFallback = true;
+            startAmbientHarp();
+          });
+        }
+      } else {
+        startAmbientHarp();
+      }
+    }
+
+    function startAmbientHarp() {
+      try {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!audioCtx) {
+          audioCtx = new AudioContext();
+          masterGain = audioCtx.createGain();
+          masterGain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+          masterGain.connect(audioCtx.destination);
+        }
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        masterGain.gain.exponentialRampToValueAtTime(0.12, audioCtx.currentTime + 1.2);
+
+        const notes = [261.63, 329.63, 392.0, 493.88, 523.25, 392.0, 329.63, 293.66];
+        let step = 0;
+
+        const playNote = () => {
+          if (!isMusicPlaying || !audioCtx) return;
+          const now = audioCtx.currentTime;
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(notes[step % notes.length], now);
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.exponentialRampToValueAtTime(0.3, now + 0.4);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + 2.5);
+          osc.connect(gain);
+          gain.connect(masterGain);
+          osc.start(now);
+          osc.stop(now + 2.6);
+          step++;
+        };
+
+        isMusicPlaying = true;
+        updateMusicUI();
+        playNote();
+        clearInterval(synthInterval);
+        synthInterval = setInterval(playNote, 1850);
+      } catch (e) {
+        isMusicPlaying = false;
+        updateMusicUI();
+      }
+    }
+
+    function stopMusic() {
+      isMusicPlaying = false;
+      updateMusicUI();
+      document.getElementById('bg-audio').pause();
+      clearInterval(synthInterval);
+      if (masterGain && audioCtx) {
+        masterGain.gain.setTargetAtTime(0.0001, audioCtx.currentTime, 0.2);
+      }
+    }
+
+    function toggleMusic() {
+      if (isMusicPlaying) stopMusic();
+      else startMusic();
+    }
+
+    function updateMusicUI() {
+      document.getElementById('music-bars').classList.toggle('eq-playing', isMusicPlaying);
+    }
+
+    /* =========================================================================
+       6. PULL-TO-REVEAL SCROLL (DRAG OR TAP)
+    ========================================================================= */
+    const MAX_SCROLL_H = 290;
+    let scrollRevealed = false;
+    let isDraggingScroll = false;
+    let dragStartY = 0;
+    let currentScrollH = 0;
+
+    function initPullScroll() {
+      const handle = document.getElementById('tassel-handle');
+      const paper = document.getElementById('scroll-paper');
+      const fingerCue = document.getElementById('finger-cue');
+
+      const completeUnroll = () => {
+        paper.classList.add('snapping');
+        paper.style.height = MAX_SCROLL_H + 'px';
+        currentScrollH = MAX_SCROLL_H;
+        if (!scrollRevealed) {
+          scrollRevealed = true;
+          fingerCue.innerHTML = `<span class="text-[10px] font-medium text-wine">${I18N[currentLang].scroll_revealed}</span>`;
+          fingerCue.classList.remove('finger-cue');
+          spawnPetalBurst(45, true);
+        }
+      };
+
+      handle.addEventListener('pointerdown', (e) => {
+        if (scrollRevealed) return;
+        isDraggingScroll = true;
+        dragStartY = e.clientY;
+        paper.classList.remove('snapping');
+        handle.setPointerCapture(e.pointerId);
+      });
+
+      handle.addEventListener('pointermove', (e) => {
+        if (!isDraggingScroll || scrollRevealed) return;
+        const delta = Math.max(0, e.clientY - dragStartY);
+        currentScrollH = Math.min(MAX_SCROLL_H, delta * 1.45);
+        paper.style.height = currentScrollH + 'px';
+        if (currentScrollH > MAX_SCROLL_H * 0.6) {
+          isDraggingScroll = false;
+          completeUnroll();
+        }
+      });
+
+      const endDrag = () => {
+        if (!isDraggingScroll) return;
+        isDraggingScroll = false;
+        completeUnroll();
+      };
+
+      handle.addEventListener('pointerup', endDrag);
+      handle.addEventListener('pointercancel', endDrag);
+      handle.addEventListener('click', () => {
+        if (!scrollRevealed) completeUnroll();
+      });
+    }
+
+    /* =========================================================================
+       7. LIVE COUNTDOWN & .ICS CALENDAR DOWNLOAD
+    ========================================================================= */
+    function updateCountdown() {
+      const target = new Date('2026-12-23T21:00:00+05:30').getTime();
+      const diff = Math.max(0, target - Date.now());
+      document.getElementById('cd-days').textContent = String(Math.floor(diff / 86400000)).padStart(2, '0');
+      document.getElementById('cd-hrs').textContent = String(Math.floor((diff / 3600000) % 24)).padStart(2, '0');
+      document.getElementById('cd-min').textContent = String(Math.floor((diff / 60000) % 60)).padStart(2, '0');
+      document.getElementById('cd-sec').textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, '0');
+    }
+
+    function downloadCalendar() {
+      const ics = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//AtherAndAsra//Wedding//EN',
+        'BEGIN:VEVENT',
+        'DTSTART:20261223T153000Z',
+        'DTEND:20261223T193000Z',
+        'SUMMARY:Shadi of Mohammed Ather Hussain & Asra Khanam',
+        'DESCRIPTION:We kindly request your punctual arrival at sharp 9:00 PM IST.',
+        'LOCATION:Qamar Pavilion Convention Hall, Chandrayangutta, Bandlaguda, Hyderabad 500005',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Ather-Asra-Shadi.ics';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(I18N[currentLang].toast_calendar);
+    }
+
+    /* =========================================================================
+       8. 3D FESTIVITIES CAROUSEL (NO DRESS CODE / NO COLOR SWATCHES)
+    ========================================================================= */
+    let activeEventIdx = 1; // Default to Shadi
+
+    function renderEventsCarousel() {
+      const stage = document.getElementById('events-stage');
+      const dots = document.getElementById('events-dots');
+      const isUr = currentLang === 'ur';
+
+      stage.innerHTML = EVENTS.map((ev, idx) => `
+        <div class="carousel-card-3d rounded-[26px] bg-ivory border border-gold/55 shadow-xl overflow-hidden text-center pb-5" data-ev-idx="${idx}">
+          ${ev.svgScene}
+          <div class="px-5 pt-2">
+            <p class="text-[10px] tracking-[0.16em] uppercase text-goldDark font-semibold">
+              ${isUr ? ev.urDate : ev.enDate}
+            </p>
+            <h3 class="font-serif text-2xl text-wine font-semibold mt-1">
+              ${isUr ? ev.urTitle : ev.enTitle}
+            </h3>
+            <p class="text-xs font-semibold text-ink mt-1.5">
+              ${isUr ? ev.urTime : ev.enTime}
+            </p>
+            <p class="text-xs text-muted mt-1 leading-snug">
+              ${isUr ? ev.urVenue : ev.enVenue}
+            </p>
+            ${
+              (isUr ? ev.urNote : ev.enNote)
+                ? `<p class="mt-2.5 inline-block px-3 py-1 rounded-full bg-wine/10 border border-wine/20 text-wine text-[10px] font-medium">${isUr ? ev.urNote : ev.enNote}</p>`
+                : ''
+            }
+            <div class="mt-4">
+              <a href="${ev.mapUrl}" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-blush border border-gold/50 text-[11px] font-semibold text-wine hover:bg-blushDeep transition">
+                <span>📍</span>
+                <span>${I18N[currentLang].open_in_maps}</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      dots.innerHTML = EVENTS.map(
+        (_, i) =>
+          `<button type="button" onclick="setEventIdx(${i})" class="h-2 rounded-full transition-all ${
+            i === activeEventIdx ? 'w-6 bg-wine' : 'w-2 bg-gold/60'
+          }" aria-label="Event ${i + 1}"></button>`
+      ).join('');
+
+      positionCarousel('#events-stage .carousel-card-3d', activeEventIdx, EVENTS.length);
+    }
+
+    function setEventIdx(i) {
+      activeEventIdx = (i + EVENTS.length) % EVENTS.length;
+      renderEventsCarousel();
+    }
+    function stepEvents(dir) {
+      setEventIdx(activeEventIdx + dir);
+    }
+
+    /* Shared 3D Carousel Positioning & Touch Swipe */
+    function positionCarousel(selector, activeIdx, total) {
+      const cards = document.querySelectorAll(selector);
+      cards.forEach((card, idx) => {
+        let diff = idx - activeIdx;
+        if (diff > total / 2) diff -= total;
+        if (diff < -total / 2) diff += total;
+
+        if (diff === 0) {
+          card.style.transform = 'translateX(-50%) scale(1) translateZ(0)';
+          card.style.opacity = '1';
+          card.style.zIndex = '20';
+          card.style.pointerEvents = 'auto';
+        } else if (diff === -1) {
+          card.style.transform = 'translateX(-118%) scale(0.84) rotateY(10deg)';
+          card.style.opacity = '0.48';
+          card.style.zIndex = '10';
+          card.style.pointerEvents = 'none';
+        } else if (diff === 1) {
+          card.style.transform = 'translateX(18%) scale(0.84) rotateY(-10deg)';
+          card.style.opacity = '0.48';
+          card.style.zIndex = '10';
+          card.style.pointerEvents = 'none';
+        } else {
+          card.style.transform = 'translateX(-50%) scale(0.7)';
+          card.style.opacity = '0';
+          card.style.zIndex = '1';
+          card.style.pointerEvents = 'none';
+        }
+      });
+    }
+
+    function bindSwipe(stageId, onSwipe) {
+      const el = document.getElementById(stageId);
+      let startX = 0;
+      el.addEventListener('touchstart', (e) => {
+        startX = e.touches[0].clientX;
+      }, { passive: true });
+      el.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].clientX - startX;
+        if (Math.abs(dx) > 40) {
+          onSwipe(dx < 0 ? 1 : -1);
+        }
+      }, { passive: true });
+    }
+
+    /* =========================================================================
+       10. MULTI-VENUE MAP SELECTOR & COPY ADDRESS
+    ========================================================================= */
+    let selectedVenueKey = 'shadi';
+
+    function selectVenue(key) {
+      selectedVenueKey = key;
+      const v = VENUES[key];
+      const isUr = currentLang === 'ur';
+
+      ['sanchak', 'shadi', 'walima'].forEach((k) => {
+        const btn = document.getElementById('tab-' + k);
+        if (k === key) {
+          btn.classList.add('bg-wine', 'text-ivory', 'shadow');
+          btn.classList.remove('text-wine');
+        } else {
+          btn.classList.remove('bg-wine', 'text-ivory', 'shadow');
+          btn.classList.add('text-wine');
+        }
+      });
+
+      const title = isUr ? v.urName : v.enName;
+      document.getElementById('map-pill-title').textContent = title;
+      document.getElementById('venue-name').textContent = title;
+      document.getElementById('venue-address').textContent = v.address;
+      document.getElementById('map-card-link').href = v.mapUrl;
+      document.getElementById('directions-btn').href = v.mapUrl;
+    }
+
+    function copyCurrentAddress() {
+      const v = VENUES[selectedVenueKey];
+      const text = `${v.enName}, ${v.address}`;
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+      } catch (e) {}
+      document.body.removeChild(ta);
+      showToast(I18N[currentLang].toast_copied);
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(t._timer);
+      t._timer = setTimeout(() => t.classList.remove('show'), 2400);
+    }
+
+    /* =========================================================================
+       11. LIGHTWEIGHT PETAL & GOLD CONFETTI CANVAS
+    ========================================================================= */
+    const petalCanvas = document.getElementById('petal-canvas');
+    const pCtx = petalCanvas.getContext('2d');
+    let petals = [];
+    let petalAnimId = null;
+
+    function resizePetalCanvas() {
+      petalCanvas.width = Math.min(window.innerWidth, 440);
+      petalCanvas.height = window.innerHeight;
+    }
+
+    function spawnPetalBurst(count = 24, withGold = false) {
+      const colors = withGold
+        ? ['#E6A8B7', '#F3D1DA', '#C9A25B', '#E5C98B', '#8E2D40']
+        : ['#E6A8B7', '#F3D1DA', '#C8778A', '#F5E1E6'];
+
+      for (let i = 0; i < count; i++) {
+        petals.push({
+          x: Math.random() * petalCanvas.width,
+          y: -15 - Math.random() * 140,
+          vx: (Math.random() - 0.5) * 1.4,
+          vy: 1.2 + Math.random() * 2.1,
+          size: 4 + Math.random() * 6,
+          rot: Math.random() * Math.PI * 2,
+          vRot: (Math.random() - 0.5) * 0.08,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          isGold: withGold && Math.random() > 0.58,
+          alpha: 0.9
+        });
+      }
+      if (!petalAnimId) animatePetals();
+    }
+
+    function animatePetals() {
+      pCtx.clearRect(0, 0, petalCanvas.width, petalCanvas.height);
+      petals = petals.filter((p) => p.y < petalCanvas.height + 24 && p.alpha > 0.02);
+
+      petals.forEach((p) => {
+        p.x += p.vx + Math.sin(p.y * 0.02) * 0.45;
+        p.y += p.vy;
+        p.rot += p.vRot;
+        if (p.y > petalCanvas.height * 0.8) p.alpha -= 0.02;
+
+        pCtx.save();
+        pCtx.globalAlpha = Math.max(0, p.alpha);
+        pCtx.translate(p.x, p.y);
+        pCtx.rotate(p.rot);
+        pCtx.fillStyle = p.color;
+        if (p.isGold) {
+          pCtx.fillRect(-p.size / 2, -p.size / 3, p.size, p.size * 0.65);
+        } else {
+          pCtx.beginPath();
+          pCtx.ellipse(0, 0, p.size, p.size * 0.58, 0, 0, Math.PI * 2);
+          pCtx.fill();
+        }
+        pCtx.restore();
+      });
+
+      if (petals.length > 0) {
+        petalAnimId = requestAnimationFrame(animatePetals);
+      } else {
+        petalAnimId = null;
+      }
+    }
+
+    /* =========================================================================
+       12. SCROLL PARALLAX & INTERSECTION REVEAL
+    ========================================================================= */
+    let lastScrollY = 0;
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      const delta = Math.max(-14, Math.min(14, (y - lastScrollY) * 0.35));
+      lastScrollY = y;
+
+      document.querySelectorAll('.fanoos-swing').forEach((el) => {
+        const dir = Number(el.getAttribute('data-swing')) || 1;
+        el.style.transform = `rotate(${delta * dir * 0.7}deg)`;
+      });
+
+      const rTL = document.getElementById('rose-tl');
+      const rBR = document.getElementById('rose-br');
+      if (rTL) rTL.style.transform = `translateY(${Math.sin(y * 0.004) * 8}px) rotate(${y * 0.015}deg)`;
+      if (rBR) rBR.style.transform = `translateY(${-Math.sin(y * 0.004) * 8}px) rotate(${-y * 0.015}deg)`;
+    }, { passive: true });
+
+    function initScrollReveal() {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in-view');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.14 }
+      );
+      document.querySelectorAll('.reveal-up').forEach((el) => observer.observe(el));
+    }
+
+    /* =========================================================================
+       13. INITIALIZATION
+    ========================================================================= */
+    window.addEventListener('resize', resizePetalCanvas);
+
+    window.addEventListener('load', () => {
+      resizePetalCanvas();
+      applyLanguage('en');
+      initPullScroll();
+      initScrollReveal();
+      bindSwipe('events-stage', stepEvents);
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      setTimeout(() => {
+        document.getElementById('preloader').classList.add('hidden-loader');
+      }, 500);
+    });
+  </script>
+</body>
+</html>
